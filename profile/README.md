@@ -12,6 +12,8 @@ AI studio for content creators: one account and one credit balance for 100+ AI v
 
 | | |
 |---|---|
+| [🔥 **99 Nano Banana 3 prompts + the image each one made**](https://github.com/ViralioAI/Awesome-Nano-Banana-3-Prompts) | Portraits, thumbnails, infographics, posters, logos. Copy, paste, try free |
+| [🎬 **AI Video Director, a free Claude Code skill**](https://github.com/ViralioAI/ai-video-director-skill) | One line in, a shot-by-shot plan with prompts for Veo 3.1, Kling, Seedance out |
 | [🍌 **FREE Nano Banana 3 & Nano Banana Pro**](https://github.com/ViralioAI/Free-Nano-Banana-3-Pro-AI-Image-Generator) | No card, free credits every day, UNLIMITED on a plan |
 | [🎬 **Veo 3.1 for ~€0.10 a clip**](https://github.com/ViralioAI/Veo3-AI-Video-Generator-Low-Cost) | With sound, or UNLIMITED at zero credits |
 | [🖼️ **46 image models from ~€0.006**](https://github.com/ViralioAI/Unlimited-AI-Image-Generator-46-Models-FLUX-Nano-Banana) | FLUX, Stable Diffusion & Nano Banana 2 Lite UNLIMITED from €25/month |
